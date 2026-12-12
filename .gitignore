@@ -10,4 +10,10 @@
 
 /app/build/outputs/apk/debug
 app/google-services.json
-/app/release/
+/app/release/.idea/
+.gradle/
+build/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
